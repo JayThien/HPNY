@@ -247,9 +247,9 @@ ctx[_0x595fa0(0x1f9)]();
                       setTimeout(function () {
                           typeText('line3', '🌸 Chúc những ước mơ 🌟, dự định 🎯 trong năm nay đều nở hoa 🌹, mang đến thành công rực rỡ 🏆 và bình an trọn vẹn 🕊️', 70, function () {
                               setTimeout(function () {
-                                  typeText('line4', '❤️Và chúc cho tình yêu của anh và em mãi hạnh phúc 🥰, bền lâu 😘 đến hết năm 2026 và thật nhiều năm sau này ❤️❤️❤️', 70, function () {
+                                  typeText('line4', '❤️Và chúc cho tình yêu của anh và em mãi hạnh phúc 🥰, bền lâu 😘 kéo dài không chỉ đến hết năm 2026 mà còn nhiều năm sau này ❤️❤️❤️', 70, function () {
                                       setTimeout(function () {
-                                          typeText('line5', '🎊🎉Chúc mừng năm mới em yêu của anh🎉🎊', 70, function () {
+                                          typeText('line5', '🎊🎉Chúc mừng năm mới, em yêu của anh!🎉🎊', 70, function () {
                                           });
                                       }, 500);
                                   });
